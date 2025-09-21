@@ -1,0 +1,7 @@
+[project]
+name = "virtualcompanion"
+version = "0.1.0"
+description = "LLM Agent system with automatic spawning and dynamic workflow integration using LangGraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
